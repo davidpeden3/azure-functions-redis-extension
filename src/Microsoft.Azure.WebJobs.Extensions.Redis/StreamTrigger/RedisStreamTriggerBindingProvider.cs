@@ -41,7 +41,6 @@ namespace Microsoft.Azure.WebJobs.Extensions.Redis
 
             if (attribute is null)
             {
-                logger?.LogError($"[{nameof(RedisStreamTriggerBindingProvider)}] No {nameof(RedisStreamTriggerAttribute)} found in parameter of provided {nameof(TriggerBindingProviderContext)}.");
                 return Task.FromResult<ITriggerBinding>(null);
             }
 
